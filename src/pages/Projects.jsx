@@ -9,7 +9,7 @@ const Projects = () => {
     <section className="max-container">
       <h1 className="head-text">
         My{" "}
-        <span className="pink-gradient_text font-semibold drop-shadow">
+        <span className="pink-gradient_text font-semibold drop-shadow-sm">
           Projects
         </span>
       </h1>

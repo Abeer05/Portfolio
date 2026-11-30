@@ -7,7 +7,7 @@ const About = () => {
     <section className="max-container">
       <h1 className="head-text">
         Hello! I'm{" "}
-        <span className="pink-gradient_text font-semibold drop-shadow">
+        <span className="pink-gradient_text font-semibold drop-shadow-sm">
           Abeer..
         </span>
       </h1>
